@@ -1,0 +1,9 @@
+transcripts.tar.gz
+entry.png
+out/
+__pycache__/
+*.jsonl
+requirements.json
+competition.json
+kit-help.txt
+push-spec.json
